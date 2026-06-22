@@ -1,0 +1,110 @@
+VSCODE Extensions
+
+-- Augment: Coding Agent Built for Large, Complex Codebases
+
+-- Azure Functions
+
+-- Azure Resources
+
+-- Code Runner
+
+-- CodeMetrics
+
+-- Container Tools
+
+-- Dart
+
+-- Data Workspace
+
+-- Deno
+
+-- Docker
+
+-- Error Lens
+
+-- ES7 React/Redux/GraphQL/ React-native snippets
+
+-- Eslint
+
+-- Flutter
+
+-- Gradle for java 
+
+-- Import Cost 
+
+-- Live Server
+
+-- Live Share
+
+-- Material Icon Theme
+
+-- Mermaid
+
+-- Moonbloom Official Theme
+
+-- Node.js Modules Intellisense
+
+-- Nodejs
+
+-- npm Intellisense
+
+-- Prettier Code Formatter
+
+-- Prettier ESLINt
+
+-- Pylance
+
+-- Python
+
+-- Python Debugger
+
+-- Remote SSH
+
+-- Remote SSH Editing Configuration Files
+
+-- Remote Explorer
+
+-- Rest Client
+
+-- SQL Bindings
+
+-- SQL Database Projects
+
+-- SQL Server (mssql)
+
+-- StandardJS JavaScript Standard Style
+
+-- Stylelint
+
+-- Surround
+
+-- svelte
+
+-- Svelte 3 snippets
+
+-- Svelte Intellisense
+ 
+-- SVG
+
+-- Tailwind CSS Intellisense
+
+-- Thunder Client 
+
+-- VS Code for Node.js Development Pack
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

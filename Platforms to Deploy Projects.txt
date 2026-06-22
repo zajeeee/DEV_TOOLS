@@ -1,0 +1,36 @@
+Platforms to Deploy Projects for FREE as a Software developer
+
+---Vercel
+https://vercel.com/
+
+---Netlify
+https://www.netlify.com/
+
+---Render
+https://render.com/
+
+---Railway
+https://railway.com/
+
+---PythonAnywhere
+https://www.pythonanywhere.com/
+
+---GitHub Pages
+https://docs.github.com/en/pages
+
+---Fly.io
+https://fly.io/
+
+---Supabase
+https://supabase.com/
+
+---Heroku
+https://www.heroku.com/
+
+---InfinityFree
+https://www.infinityfree.com/
+
+---
+
+
+
